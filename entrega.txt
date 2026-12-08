@@ -1,0 +1,10 @@
+1. Hemos consegido que nuestro compilador lleve a la tabla de simbolos las declaraciones 
+locales (var..fvar). Tambien hemos conseguido hacer la tabla de cuadruplas para las 
+expresiones aritmeticas y booleanas con exp_a y exp_b y la asignacion.
+
+2. Como hemos aplicado Fortran hemos añadido operando_b e identificador_b para poder diferenciar 
+las aritmeticas y las booleanas.
+
+3. Abres la terminal y ejecutas make. Despues pones ./compilador y el nombre del .alg que quieras
+analizar.
+
